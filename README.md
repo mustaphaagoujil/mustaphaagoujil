@@ -14,3 +14,18 @@ Here are some ideas to get you started:
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
 -->
+# Hi, I'm Mustapha 👋
+
+## 💻 Skills
+- HTML
+- CSS
+- Git
+- GitHub
+
+## 📚 Currently Learning
+- JavaScript
+- Responsive Web Design
+
+## 🚀 Goals
+- Build modern websites
+- Create projects with GitHub Pages
